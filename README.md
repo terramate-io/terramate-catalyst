@@ -1,62 +1,161 @@
-# Terramate Catalyst
+<img width="4856" height="1000" alt="github-banner" src="https://terramate.io/github/gh_catalyst_banner.png" />
+"
+<div align="center">
+   <div>
+      <h3>
+        <a href="https://terramate.io/rethinking-iac/technical-introduction-to-terramate-catalyst/">
+            <strong>What is Terramate Catalyst</strong>
+         </a> <br> <br>
+         <a href="https://cloud.terramate.io">
+            <strong>Terramate Cloud</strong>
+         </a> · 
+         <!-- <a href="https://terramate.io/self-host">
+            <strong>Self Host</strong>
+         </a> ·  -->
+         <a href="https://terramate.io/demo">
+            <strong>Demo</strong>
+         </a>
+      </h3>
+   </div>
 
-Access our early [Documentation of Terramate Catalyst](CATALYST.md).
+   <div>
+      <a href="https://terramate.io/docs"><strong>Docs</strong></a> ·
+      <a href="https://github.com/terramate-io/terramate-catalyst/issues"><strong>Report Bug</strong></a> ·
+      <a href="https://terramate.io/ideas"><strong>Feature Request</strong></a> ·
+      <a href="https://terramate.io/changelog"><strong>Changelog</strong></a> ·
+      <!-- <a href="https://terramate.io/roadmap"><strong>Roadmap</strong></a> · -->
+   </div>
+   <br/>
+   <span>Terramate uses <a href="https://github.com/orgs/langfuse/discussions"><strong>GitHub Discussions</strong></a> and <a href="https://terramate.io/discord"><strong>Discord</strong></a> for Support and Feature Requests.</span>
+   <br/>
+   <!-- <span><b>We're hiring.</b> <a href="https://langfuse.com/careers"><strong>Join us</strong></a> in product engineering and technical go-to-market roles.</span> -->
+   <br/>
+   <br/>
+   <div>
+   </div>
+</div>
+
+<p align="center">
+   <a href="https://github.com/langfuse/langfuse/blob/main/LICENSE">
+   <img src="https://img.shields.io/badge/License-MIT-E11311.svg" alt="MIT License">
+   </a>
+   <a href="https://www.ycombinator.com/companies/langfuse"><img src="https://img.shields.io/badge/Y%20Combinator-W23-orange" alt="Y Combinator W23"></a>
+   <a href="https://hub.docker.com/u/langfuse" target="_blank">
+   <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/langfuse/langfuse?labelColor=%20%23FDB062&logo=Docker&labelColor=%20%23528bff"></a>
+   <a href="https://pypi.python.org/pypi/langfuse"><img src="https://img.shields.io/pypi/dm/langfuse?logo=python&logoColor=white&label=pypi%20langfuse&color=blue" alt="langfuse Python package on PyPi"></a>
+   <a href="https://www.npmjs.com/package/langfuse"><img src="https://img.shields.io/npm/dm/langfuse?logo=npm&logoColor=white&label=npm%20langfuse&color=blue" alt="langfuse npm package"></a>
+   <br/>
+   <a href="https://discord.com/invite/7NXusRtqYU" target="_blank">
+   <img src="https://img.shields.io/discord/1111061815649124414?logo=discord&labelColor=%20%235462eb&logoColor=%20%23f5f5f5&color=%20%235462eb"
+      alt="chat on Discord"></a>
+   <a href="https://twitter.com/intent/follow?screen_name=langfuse" target="_blank">
+   <img src="https://img.shields.io/twitter/follow/langfuse?logo=X&color=%20%23f5f5f5"
+      alt="follow on X(Twitter)"></a>
+   <a href="https://www.linkedin.com/company/langfuse/" target="_blank">
+   <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff"
+      alt="follow on LinkedIn"></a>
+   <a href="https://github.com/langfuse/langfuse/graphs/commit-activity" target="_blank">
+   <img alt="Commits last month" src="https://img.shields.io/github/commit-activity/m/langfuse/langfuse?labelColor=%20%2332b583&color=%20%2312b76a"></a>
+   <a href="https://github.com/langfuse/langfuse/" target="_blank">
+   <img alt="Issues closed" src="https://img.shields.io/github/issues-search?query=repo%3Alangfuse%2Flangfuse%20is%3Aclosed&label=issues%20closed&labelColor=%20%237d89b0&color=%20%235d6b98"></a>
+   <a href="https://github.com/langfuse/langfuse/discussions/" target="_blank">
+   <img alt="Discussion posts" src="https://img.shields.io/github/discussions/langfuse/langfuse?labelColor=%20%239b8afb&color=%20%237a5af8"></a>
+   <a href="https://deepwiki.com/langfuse/langfuse" target="_blank">
+   <img alt="Ask DeepWiki" src="https://deepwiki.com/badge.svg"></a>
+</p>
+
+<p align="center">
+  <a href="./README.md"><img alt="README in English" src="https://img.shields.io/badge/English-d9d9d9"></a>
+  <a href="./README.cn.md"><img alt="简体中文版自述文件" src="https://img.shields.io/badge/简体中文-d9d9d9"></a>
+  <a href="./README.ja.md"><img alt="日本語のREADME" src="https://img.shields.io/badge/日本語-d9d9d9"></a>
+  <a href="./README.kr.md"><img alt="README in Korean" src="https://img.shields.io/badge/한국어-d9d9d9"></a>
+</p>
+
+Terramate Catalyst is part of the Terramate [Infrastructure as Code Development Platform](https://terramate.io/docs/).
+It lets platform teams create, version, share, and publish IaC-managed infrastructure environments,
+so application developers can self-serve deployments of even complex infrastructure without needing to learn Terraform/OpenTofu internals.
+
+- **Platform teams** define golden paths using Components and Bundles, constraining consumers to safe, approved configurations while keeping every change versioned, reviewed, and auditable in Git.
+- **Developers** get a simple, predictable self-service workflow—no HCL. No state bootstrapping, no provider setup, no variable mess. They focus on what they need: “a database,” “a queue,” “a bucket.” 
+
+Catalyst makes developer self-service safe, fast, and scalable: you ship compliant abstractions once, then teams deploy infrastructure-backed services through a simple YAML interface—across any number of stacks and workflows—without sacrificing standardization or control. Think of Catalyst as Helm for infrastructure environments: packaging repeatable patterns so teams can deploy without copy-paste or deep IaC expertise.
+
+<div align="center">
+  <a href="https://terramate.io/docs/catalyst/overview"><strong>Docs</strong></a> ·
+  <a href="https://terramate.io/demo"><strong>Book a demo</strong></a> ·
+  <a href="./CHANGELOG.md"><strong>Changelog</strong></a> ·
+  <a href="./LICENSE"><strong>License</strong></a>
+</div>
+
+<p align="center">
+  <a href="https://terramate.io/docs/catalyst/overview">
+    <img src="https://img.shields.io/badge/Docs-terramate.io-blue?logo=readthedocs" alt="Docs">
+  </a>
+  <a href="https://terramate.io/demo">
+    <img src="https://img.shields.io/badge/Demo-Book%20a%20demo-12b76a?logo=google-meet&logoColor=white" alt="Demo">
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-Commercial-E11311.svg" alt="Commercial License">
+  </a>
+  <a href="https://twitter.com/terramate_io">
+    <img src="https://img.shields.io/twitter/follow/terramate_io?logo=x&label=Follow&style=social" alt="Follow on X">
+  </a>
+  <a href="https://www.linkedin.com/company/terramate-io/">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn">
+  </a>
+</p>
+
+---
 
 ## What is Terramate Catalyst?
 
-Terramate Catalyst is a special distribution of Terramate CLI supporting all the same base features but adding powerful additional capabilities to make itt scalable for any size of teams.
+Terramate Catalyst is a special distribution of the Terramate CLI. It includes all core Terramate capabilities and adds opinionated, powerful features to make platform-provided self-service work at any team size.
 
-The main goal is to enable self service by abstracting away all the details from the end user.
+Catalyst focuses on:
+- Defining platform-owned service abstractions and guardrails
+- Hiding cloud/IaC complexity from application engineers
+- Enabling safe promotion of services across environments
+- Scaling to large estates with fast, reliable workflows
 
-## Important personas and how we see them
+Learn more in the docs: https://terramate.io/docs/catalyst/overview  
+Early internal notes: [CATALYST.md](CATALYST.md)
 
-We differentiate between two main groups of users in Terramate Catalyst.
+## Core capabilities
 
-- Platform Engineers - provide, maintain, and are responsible for infrastructure
-- Application Engineers/Developers - require infrastructure and run-time environments to execute their applications/services
+- Self-service via simple YAML
+  - App engineers describe intent (e.g., new service with backing cloud resources) without IaC details.
+- Platform-defined abstractions
+  - Blueprints chosen and maintained by platform teams to encode best practices, compliance, and security.
+- Multi-engine orchestration
+  - Use Terraform, OpenTofu, Helm, Kustomize, CloudFormation—or any combination.
+- Environment promotion
+  - Move from dev → staging → prod with consistent, auditable deltas and minimal input.
+- Safer change management at scale
+  - Group resources into stacks to reduce blast radius and keep deploys fast.
+- Seamless integration
+  - Hook into existing DNS, load balancers, and networks without exposing complexity to app teams.
 
-While platform engineers are infrastructure experts, and need to keep risk potential low and security high, application engineers shall not require to know about all the details but instead just require a new service to store data (e.g. databases, cloud storage) or send/receive events (e.g. queueing service).
+## Who is it for?
 
-The ideas is that platform engineers provide easy to use abstraction layers for application engineers to spawn new services and required backing infrastructre in very short amounts of time.
+- Platform Engineers: provide, maintain, and are responsible for infrastructure. Define the catalog, guardrails, and compliance.
+- Application Engineers/Developers: require infrastructure and runtime environments to run their services. Interact via a simple YAML interface and PRs.
 
-In addition application engineers should be able to easily promote their work through various pre-production and finally to producation environments.
+## How Catalyst enables self-service
 
-This can be considered as self-service and be integrated into internal developer portals as well as any other automation or existing workflows.
+1. Platform teams define service types (frontends, backends, consumers, workers) and guardrails.  
+2. Application engineers choose from the catalog, fill in a minimal YAML, and open a PR.  
+3. Catalyst translates intent into standardized, compliant configurations and stacks using the chosen engines.  
+4. Teams promote through environments by selecting the next stage and scale differences—Catalyst handles the rest.
 
-## How can catalyst help to provide self-service
+## Getting started
 
-The interface for application engineers is a simple YAML file.
+Read the overview and concepts:  
+https://terramate.io/docs/catalyst/overview
 
-The best simple case can be that the engineer requiring to spawn a new service just gives that service a name, selects the required backing cloud services, creates a pull request and can start adding the required business logic within minutes instead of days.
+Want to see it in action or discuss your setup?  
+https://terramate.io/demo
 
-All the required details like what run-time environment shall be used, into what network a required database shall be deployed, how does the application access the database, how does the application deploy shall not be of any concern and just be forgotten about the application developer.
+## License
 
-On the other side the required details shall be the concern of a platform engineer. Catalyst provides the capability to translate the inputs the application developer provides into more complex configurations. The platform engineer defined how a cloud resources need to be configured to be compliant, where the resources need to be deployed, how the resources are grouped together into stacks to lower risks of later changes (reduce the blast radius, reduce deployment times on changes in configuration).
+Commercial license. See [LICENSE](./LICENSE).
 
-The platform team also decides what technologies are used as an "engine" behind the scenes: Terraform, OpenTofu, Helm, Kustomize, CloudFormation, or any combination of those or other IaC tools.
-
-Catalyst can be used to genearte any combination, any complexity, and any scale based on a simple interface that is provided to the aplication developer and filled with pre-selected set of possible values.
-
-When promoting the service through environments e.g. from dev to staging to production, the application developer should only choose where to go next and what differences in scale are required.
-
-Catalyst takes the responsibility to:
-
-- provide standardized interfaces to application developers
-- hide the complexity from non-experts
-- allow to define those interfaces to the needs of applications developers by platform teams
-- provide standardized, compliant and secure configuration behind the scenes
-- allow experts to build whatever is required and decide on the flexibility given to the user
-- create a collection of different service types to choose from: frontends, backends, consumers, wokers
-- integrate new services into existing configurations like DNS, load-balancers, networks
-- promote configurations through environments with easy
-
-Catalyst enables non-cloud-experts by empowering cloud-experts to hide all the rrequired details and complexity from the end-users.
-
-The benefits are
-
-- standadized interfaces prevent misconfigurations
-- simpler configurations lead to faster go to market for new services/workloads/applications.
-- hidden details allow for transparent refactors and contineous improvements of the platform behind the scenes.
-- single points of truth allow to roll out any on required security, compliance or performance upgrades globally without bothering application developers
-
-[contact us]: https://terramate.io/demo
