@@ -1,5 +1,13 @@
 # Terramate Catalyst
 
+> [!WARNING]
+> **This repository has been archived.**
+> Terramate Catalyst is now part of the open-source [Terramate CLI](https://github.com/terramate-io/terramate).
+> All future development and updates will happen there.
+> Please refer to the [Terramate CLI repository](https://github.com/terramate-io/terramate) for the latest features, documentation, and support.
+
+---
+
 Access our early [Documentation of Terramate Catalyst](CATALYST.md).
 
 ## What is Terramate Catalyst?
